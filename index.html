@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/00faa51499.js" crossorigin="anonymous"></script>
+</head>
+
+
+<body>
+    <div class="header">
+    <div class="container">
+        <div class="top-bar">
+        <h1 class="logo">R<span class="name">IYA</span></h1>
+        
+        <nav>
+            <i class="fas-fa-bars" onclick="openmenu()"></i>
+            <ul>
+                <li> <a href="#home">Home</a></li>
+                <li> <a href="#about">About</a></li>
+                <li> <a href="#services">Services</a></li>
+                <li> <a href="#portfolio">Portfolio</a></li>
+                <li> <a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+        </nav>
+        </div>
+        
+        <div class="header-text">
+            <p>Computer Science Student</p>
+            <h1>Hi, I'm <span>Riya Aggarwal</span><br>from India</h1>
+        </div>
+    </div>
+</div>
+<!-- about -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="profilepic.jpeg">
+            </div>
+                <div class="about-col-2">
+                    <h1> About Me</h1>
+                    <p>Hi, I'm Riya, and I sit happily at the intersection of clean code and beautiful design. I'm currently persuing  Computer Science at Scaler School of Technology, but my passion really lies in the moment a complex programming challenge meets a frustrating user experience. That's where I step in.
+
+                        I don't just see screens; I see opportunities to make digital life easier. My foundation in Data Structures and Algorithms allows me to write efficient, scalable code, while my love for UI/UX design ensures that the final product is a genuine pleasure to use. In short: I build things that work seamlessly and look great doing it.I'm constantly looking for the next problem to solve and the next team to learn from. If you're looking for someone who brings both the technical discipline of a coder and the empathy of a designer, let's connect—I'm ready to turn ideas into polished products. </p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing web app interfaces</li>
+                            <li><span>Web development</span><br>Web app Development </li>
+                            <li><span>App development </span><br>Building Android /IOS apps</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul> 
+                            <li><span>2024 - Current</span><br>UI/UX Design Training </li>
+                            <li><span>2022 - 2024</span>Web Development Training</li>
+                            <li><span>2021 - 2022</span>UI/UX Design Managing</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span> 2025 </span><br>UI/UX Design Training</li>
+                            <li><span> 2025 </span><br> Bsc from Scaler School of Technology</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--services-->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2> Web Development</h2>
+                <p>I engineer modern, responsive websites and web applications. My focus is on writing clean, semantic HTML and efficient CSS (using Flexbox/Grid) to ensure cross-browser compatibility and maintainable code structure. I deliver fast, user-friendly front-end experiences.</p>
+                <a href="#">Learn More</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                <h2>UI/UX Design</h2>
+                <p> I translate complex problems into intuitive, enjoyable digital interfaces. My process includes user research, creating detailed wireframes, and building high-fidelity prototypes in Figma. I focus on information hierarchy and accessibility to achieve exceptional user flow.</p>
+                <a href="#">Learn More</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>App Design</h2>
+                <p>I design and prototype native mobile application interfaces (Android/iOS). I specialize in mobile-first design thinking, creating component libraries, and ensuring brand consistency across all screens. I prepare pixel-perfect assets ready for developer hand-off.</p>
+                <a href="#">Learn More</a>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+<!--portfolio-->
+<div id="portfolio">
+    <div class="conatiner">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="https://static.resumegiants.com/wp-content/uploads/sites/25/2022/06/09105622/Professional-portfolio-736x414.webp">
+                <div class="layer">
+                    <h3> Portfolio</h3>
+                    <p>A project demonstrating my full command of modern front-end development. I designed the UI/UX and engineered a fully responsive single-page application using semantic HTML, Flexbox, and custom JavaScript for the interactive elements (tabs, contact form).</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="https://i.pinimg.com/736x/1f/c2/34/1fc234d5fdab38441131af8daea35402.jpg">
+                <div class="layer">
+                    <h3>Flower Shop Website</h3>
+                    <p>Developed the entire front-end structure for a conceptual flower shop. The core challenge was optimizing the product catalog UI for seamless browsing and purchase on both desktop and mobile, resulting in a clean, high-conversion user flow.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div>
+<!--contact -->
+<div id="contact">
+    <div class="conainer">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title"> Contact Me</h1>
+                <p> <i class="fa-solid fa-paper-plane"></i>contact@example.com</p>
+                <p><i class="fa-solid fa-phone"></i>0123456789</p>
+               
+                <div class="social-icons">
+                    <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://x.com/?lang=en"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com/feed/"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="" class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+            <form>
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="Email" placeholder="Your Email" required>
+                <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                <button type="Submit" class="btn ">Submit</button>
+            </form>
+        </div>
+    </div>
+    </div>
+</div>
+<!--copyright-->
+<div class="copyright">
+    <p>Copyright<i class="fa-solid fa-copyright"></i> Riya. Made with love <i class="fa-solid fa-heart"></i> </p>
+</div>
+ <script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+
+
+        }
+        for(tabcontent of tabcontents ){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+       
+    var sidemenu = document.querySelector('nav ul');
+    
+   
+    function openmenu(){
+        sidemenu.style.right = "0"; 
+    }
+    
+    
+    function closemenu(){
+        sidemenu.style.right = "-200px"; 
+    }
+    
+    }
+ </script> 
+    
+</body>
+</html>
